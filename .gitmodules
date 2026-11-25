@@ -1,0 +1,3 @@
+[submodule "ft_hangouts"]
+	path = ft_hangouts
+	url = git@github.com:STC71/42_ft_hangouts.git
